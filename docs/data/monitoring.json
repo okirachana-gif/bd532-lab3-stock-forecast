@@ -1,0 +1,51 @@
+{
+ "n_matured": 0,
+ "coverage_all": null,
+ "interval_level": 0.8,
+ "by_horizon": [
+  {
+   "h": 1,
+   "n": 0,
+   "test_model_err": 1.3547,
+   "test_coverage": 0.774
+  },
+  {
+   "h": 2,
+   "n": 0,
+   "test_model_err": 1.9847,
+   "test_coverage": 0.7728
+  },
+  {
+   "h": 3,
+   "n": 0,
+   "test_model_err": 2.4392,
+   "test_coverage": 0.7852
+  },
+  {
+   "h": 4,
+   "n": 0,
+   "test_model_err": 2.8515,
+   "test_coverage": 0.7896
+  },
+  {
+   "h": 5,
+   "n": 0,
+   "test_model_err": 3.2108,
+   "test_coverage": 0.7832
+  },
+  {
+   "h": 6,
+   "n": 0,
+   "test_model_err": 3.5208,
+   "test_coverage": 0.7864
+  },
+  {
+   "h": 7,
+   "n": 0,
+   "test_model_err": 3.8014,
+   "test_coverage": 0.782
+  }
+ ],
+ "alerts": [],
+ "updated_at": "2026-12-20T06:47:36+00:00"
+}
