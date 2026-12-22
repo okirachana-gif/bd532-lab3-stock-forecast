@@ -1,13 +1,18 @@
 {
- "n_matured": 0,
- "coverage_all": null,
+ "n_matured": 10,
+ "coverage_all": 1.0,
  "interval_level": 0.8,
  "by_horizon": [
   {
    "h": 1,
-   "n": 0,
+   "n": 10,
    "test_model_err": 1.3547,
-   "test_coverage": 0.774
+   "test_coverage": 0.774,
+   "model_err": 0.993,
+   "naive_err": 0.987,
+   "coverage": 1.0,
+   "direction_acc": 0.7,
+   "skill_vs_naive": -0.61
   },
   {
    "h": 2,
@@ -47,5 +52,5 @@
   }
  ],
  "alerts": [],
- "updated_at": "2026-12-21T21:06:33+00:00"
+ "updated_at": "2026-12-22T19:23:19+00:00"
 }
