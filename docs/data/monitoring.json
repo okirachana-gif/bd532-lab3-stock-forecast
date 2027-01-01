@@ -1,18 +1,18 @@
 {
- "n_matured": 220,
- "coverage_all": 0.991,
+ "n_matured": 270,
+ "coverage_all": 0.993,
  "interval_level": 0.8,
  "by_horizon": [
   {
    "h": 1,
-   "n": 50,
+   "n": 60,
    "test_model_err": 1.3547,
    "test_coverage": 0.774,
-   "model_err": 0.746,
-   "naive_err": 0.757,
-   "coverage": 0.98,
-   "direction_acc": 0.66,
-   "skill_vs_naive": 1.45
+   "model_err": 0.754,
+   "naive_err": 0.758,
+   "coverage": 0.983,
+   "direction_acc": 0.583,
+   "skill_vs_naive": 0.53
   },
   {
    "h": 2,
@@ -27,36 +27,36 @@
   },
   {
    "h": 3,
-   "n": 40,
+   "n": 50,
    "test_model_err": 2.4392,
    "test_coverage": 0.7852,
-   "model_err": 1.335,
-   "naive_err": 1.373,
-   "coverage": 0.975,
-   "direction_acc": 0.8,
-   "skill_vs_naive": 2.77
+   "model_err": 1.469,
+   "naive_err": 1.499,
+   "coverage": 0.98,
+   "direction_acc": 0.68,
+   "skill_vs_naive": 2.0
   },
   {
    "h": 4,
-   "n": 30,
+   "n": 40,
    "test_model_err": 2.8515,
    "test_coverage": 0.7896,
-   "model_err": 1.588,
-   "naive_err": 1.624,
+   "model_err": 1.724,
+   "naive_err": 1.767,
    "coverage": 1.0,
-   "direction_acc": 0.7,
-   "skill_vs_naive": 2.22
+   "direction_acc": 0.6,
+   "skill_vs_naive": 2.43
   },
   {
    "h": 5,
-   "n": 20,
+   "n": 30,
    "test_model_err": 3.2108,
    "test_coverage": 0.7832,
-   "model_err": 2.121,
-   "naive_err": 2.037,
+   "model_err": 1.875,
+   "naive_err": 1.875,
    "coverage": 1.0,
-   "direction_acc": 0.85,
-   "skill_vs_naive": -4.12
+   "direction_acc": 0.733,
+   "skill_vs_naive": 0.0
   },
   {
    "h": 6,
@@ -71,16 +71,16 @@
   },
   {
    "h": 7,
-   "n": 10,
+   "n": 20,
    "test_model_err": 3.8014,
    "test_coverage": 0.782,
-   "model_err": 1.215,
-   "naive_err": 1.847,
+   "model_err": 1.335,
+   "naive_err": 1.808,
    "coverage": 1.0,
-   "direction_acc": 0.9,
-   "skill_vs_naive": 34.22
+   "direction_acc": 0.75,
+   "skill_vs_naive": 26.16
   }
  ],
  "alerts": [],
- "updated_at": "2026-12-31T19:54:19+00:00"
+ "updated_at": "2027-01-01T19:55:17+00:00"
 }
